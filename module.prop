@@ -1,0 +1,7 @@
+id=nocrashuploader
+name=NoCrashUploader (Meta Quest)
+version=1.1.0
+versionCode=2
+minMagisk=20400
+author=sheep
+description=Prevents the native crash-report uploader (ovr_crashuploader64, init service "crashuploader") from running and fixes any upload retry loop that causes high idle CPU and battery drain when telemetry endpoints are unreachable.
